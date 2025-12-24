@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .Form-container
+    {display: flex;
+      justify-content:space-between;
+   }
+   .Form 
+   {width: 45%;}
+   .Form-Group 
+   {
+      display: flex;
+      align-items:center;
+      margin-bottom:10px;
+   }
+   .Form-Group label
+   {
+      display: inline-block;
+      width:150px;
+   }
+   .Form-Group input,.Form-Group select,.Form-Group textarea
+   {width: 200px;}
+   .Form-Group input[type="radio"]
+   {
+      width:auto;
+   }
+   textarea
+   {
+      height: 60px;
+      width: 200px;
+   }
+   .buttons
+   {
+      margin-top: 10px;
+
+   }
+  .buttons input
+  {
+   margin-right: 10px;
+  }
+</style>
+
+</head>
+ 
+<body> 
+   <div class="Form-container">
+      <div class="Form">
+    
+      <h1>STUDENT REGESTRATION </h1>
+     
+       
+        <div class="Form-Group">
+         <label for="Full Name:">Full Name:</label>
+            <input type="text" name="Full Name:">
+         </div>
+
+         <div class="Form-Group">
+             <label for="Email:">Email:</label>
+            <input type="text" name="Email:">
+         </div>
+
+         <div class="Form-Group">
+             <label for="Mobile No:">Mobile No:</label>
+            <input type="text" name="Mobile No:">
+         </div>
+
+         <div class="Form-Group">
+             <label for="Address:">Address:</label>
+            <textarea id="Address" name="Address"></textarea>
+         </div>
+         
+         <div class="Form-Group">
+             <label for="Nationality:">Nationality:</label>
+            <input type="text" name="Nationality:">
+         </div>
+         
+         <div class="Form-Group">
+            <label for="Date of Birth:">Date of Birth:</label>
+            <input type="date" name="Date of Birth:">
+         </div>
+
+         <div class="Form-Group">
+            <label for="Gender:">Gender:</label>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">Female</label>
+         </div>
+
+         <div class="Form-Group">
+            <label for="Highest Degree:">Highest Degree:</label>
+           <select type="dropdown">
+            <option value="">Select Degree</option>
+            <option value="">b.tech</option>
+            <option value="">computer science honors</option>
+            <option value="">bca</option>
+            <option value="">diploma</option></select>
+         </div>
+
+        <div class="Form-Group">
+            <label for="CPI:">CPI:</label>
+            <input type="text" name="CPI:">
+            </div>
+
+            <div class="Form-Group">
+                <label for="University:">University:</label>
+            <input type="text" name="University:">
+            </div>
+
+            <div class="Form-Group">
+                 <label for="Passing Year:">Passing Year:</label>
+                <select type="dropdown" name="Passing Year:">
+                 <option value="">Select Degree</option>
+                 <option value="">2024</option>
+                 <option value="">2025</option>
+                 <option value="">2026</option>
+                 <option value="">2027</option></select>
+            </div>
+
+            <div class="button">
+             <input type="button" value="Submit">
+             <input type="reset" value="Cancel">
+            </div>
+      </div>
+   
+   
+   
+
+
+
+
+
+
+   <div class="Form">
+   
+      <h1>COVID-19 VACCINE REGESTRATION FORM</h1>
+      
+       <div class="Form-Group">
+            <label for="First Name:"> Name:</label>
+           <input type="text" name="First Name:">
+           
+           <input type="text" name="Last name:">
+        </div>
+
+       
+
+        <div class="Form-Group">
+           <label for="Adhar number:">Adhar number:</label>
+           <input type="text" name="Adhar number:">
+        </div>
+
+        <div class="Form-Group">
+          <label for="Vaccination center Name:">Vaccination center Name:</label>
+         <select type="dropdown">
+          <option value="">Please Select Vaccination center Name </option>
+          <option value="">Rajkot</option>
+          <option value="">Surat</option>
+          <option value="">Ahemdabad</option>
+          <option value="">Jamnagar</option></select>
+         </div>
+
+      <div class="Form-Group">
+         <label for="Date of Dose:">Date of Dose:</label>
+         <input type="date" name="Date of Dose:">
+      </div>
+
+      <div class="Form-Group">
+          <label for="Dose Number:">Dose Number:</label>
+         <input type="text" name="Dose Number:">
+      </div>
+
+      <div class="button">
+         <input type="button" value="CLICK HERE">
+         <input type="reset" value="CANCLE">
+      </div>
+   </div>
+</body>
+</html>
